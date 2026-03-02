@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="todolist.css" />
+
+</head>
+
+<body>
+    <div class="main">
+        <h1 class="ak">TO DO LIST</h1>
+        <div class="add">
+            <button id="addTaskBtn">Add Task</button>
+        </div>
+
+        <div class="t-main">
+            <table id="taskTable">
+                <thead>
+                    <tr>
+                        <th class="th">Team member</th>
+                        <th class="th">Task Description</th>
+                        <th class="th">Priority</th>
+                        <th class="th">Duedate</th>
+                        <th class="th">Action</th>
+                    </tr>
+                </thead>
+            </table>
+        </div>
+
+        <div class="form-container" id="formContainer">
+            <button class="close-btn" id="closeBtn">&times;</button><br /><br />
+
+            <div class="a">
+                <label>Member name:</label>
+                <input type="text" id="memberName" />
+            </div>
+
+            <div class="a">
+                <label>Task Description:</label>
+                <input type="text" id="taskDesc" />
+            </div>
+
+            <div class="a">
+                <label>Priority:</label>
+                <select id="priority">
+                    <option value="">Select</option>
+                    <option value="High">High</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Low">Low</option>
+                </select>
+            </div>
+
+            <div class="a">
+                <label>Date:</label>
+                <input type="date" id="dueDate" />
+            </div>
+
+            <button class="form-btn" id="addToListBtn">Add to list</button>
+            <button class="form-btn" id="clearBtn">Clear</button>
+        </div>
+    </div>
+</body>
+
+<script src="todolist.js"></script>
+
+</html>

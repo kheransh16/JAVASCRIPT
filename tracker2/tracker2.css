@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 360px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    border-radius: 16px;
+    padding: 25px 28px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+    color: #fff;
+}
+
+h2 {
+    text-align: center;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.balance {
+    text-align: center;
+    margin: 15px 0;
+}
+
+.balance h1 {
+    font-size: 2.2rem;
+    margin: 8px 0;
+}
+
+.inc-exp-container {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.inc-exp-container div {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 12px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.inc-exp-container div:hover {
+    transform: translateY(-4px);
+}
+
+#list {
+    list-style: none;
+    padding: 0;
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+#list li {
+    background: rgba(255, 255, 255, 0.2);
+    margin: 6px 0;
+    padding: 8px 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.control {
+    margin: 10px 0;
+}
+
+.control label {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.control input {
+    width: 100%;
+    padding: 8px 10px;
+    margin-top: 4px;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.25);
+    color: #fff;
+}
+
+.control input::placeholder {
+    color: #ddd;
+}
+
+.btn {
+    margin-top: 12px;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #00f2fe, #4facfe);
+    color: #fff;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}

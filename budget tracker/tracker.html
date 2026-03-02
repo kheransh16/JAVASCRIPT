@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Simple Budget Tracker</title>
+    <link rel="stylesheet" href="tracker.css">
+</head>
+
+<body>
+
+    <h2>Budget Tracker</h2>
+
+    <div class="summary">
+        <p>Income: ₹ <span id="in">0</span></p>
+        <p>Expense: ₹ <span id="ex">0</span></p>
+        <p><b>Balance: ₹ <span id="bal">0</span></b></p>
+    </div>
+
+    <hr>
+
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Name</th>
+                <th>Amount</th>
+                <th>Type</th>
+                <th>Delete</th>
+            </tr>
+        </thead>
+        <tbody id="data"></tbody>
+    </table>
+
+    <form onsubmit="return false;">
+        <h3>Add New</h3>
+
+        <select id="kind">
+            <option value="income">Income</option>
+            <option value="expense">Expense</option>
+        </select>
+
+        <input type="text" id="title" placeholder="Name">
+        <input type="number" id="money" step="any" placeholder="Amount">
+
+        <button onclick="add()">Add</button>
+    </form>
+
+    <script src="tracker.js"></script>
+</body>
+
+</html>

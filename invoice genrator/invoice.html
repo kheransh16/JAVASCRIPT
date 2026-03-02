@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Invoice Generator</title>
+    <link rel="stylesheet" href="invoice.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Invoice Generator</h1>
+
+        <input type="text" id="cname" placeholder="Customer Name">
+        <input type="text" id="cnumber" placeholder="Customer Number">
+        <input type="text" id="product" placeholder="Product Name">
+        <input type="text" id="productId" placeholder="Product ID">
+        <input type="text" id="SGST" placeholder="SGST">
+        <input type="text" id="CGST" placeholder="CGST">
+        <input type="number" id="qty" placeholder="Quantity">
+        <input type="number" id="price" placeholder="Price">
+
+        <button onclick="generateInvoice()">Generate Invoice</button>
+        <button class="download" onclick="downloadPDF()">Download PDF</button>
+
+        <div id="invoice"></div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="invoice.js"></script>
+
+</body>
+
+</html>

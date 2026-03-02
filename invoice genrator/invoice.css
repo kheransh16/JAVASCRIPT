@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1d2b64, #f8cdda);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 95%;
+    max-width: 500px;
+    background: rgba(247, 240, 183, 0.637);
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #1d2b64;
+    outline: none;
+    box-shadow: 0 0 5px rgba(29, 43, 100, 0.5);
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #1d2b64;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: #0f1a40;
+}
+
+.download {
+    background: #28a745;
+}
+
+.download:hover {
+    background: #1e7e34;
+}
+
+#invoice {
+    margin-top: 20px;
+}
+
+.invoice-card {
+    background: #f4f6f9;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.invoice-card h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.invoice-card p {
+    margin: 5px 0;
+}
+
+.invoice-card h3 {
+    text-align: right;
+    color: #1d2b64;
+}
+
+.line {
+    height: 2px;
+    background: #ccc;
+    margin: 10px 0;
+}

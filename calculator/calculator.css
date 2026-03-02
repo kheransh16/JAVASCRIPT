@@ -1,0 +1,133 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #141E30, #243B55);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+input{
+    margin-right: 50px;
+}
+.main {
+    width: 320px;
+    padding: 20px;
+    border-radius: 25px;
+    background: #1c1c1c;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+
+#c1 {
+    width: 100%;
+    height: 70px;
+    border: none;
+    outline: none;
+    background: #000;
+    color: white;
+    font-size: 35px;
+    text-align: right;
+    padding-right: 15px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.row1,
+.row2,
+.row3,
+.row4,
+.row5 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+button {
+    height: 65px;
+    border: none;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+
+
+.row2 button,
+.row3 button,
+.row4 button,
+.row5 button {
+    background: #333;
+    color: white;
+}
+
+.row1 button {
+    background: #a5a5a5;
+    color: black;
+}
+
+button[style] {
+    background: #ff9500 !important;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.8;
+    transform: scale(1.05);
+}
+
+
+button:active {
+    transform: scale(0.95);
+}
+
+
+@media(max-width:400px) {
+    .main {
+        width: 90%;
+    }
+}
+
+
+button {
+    height: 65px;
+    border: none;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    color: white;
+}
+
+
+.row1 button {
+    background: linear-gradient(145deg, #ff416c, #ff4b2b);
+}
+
+
+.row2 button,
+.row3 button,
+.row4 button,
+.row5 button {
+    background: linear-gradient(145deg, #00c6ff, #0072ff);
+}
+
+
+button[style] {
+    background: linear-gradient(145deg, #f7971e, #ffd200) !important;
+    color: black;
+}
+
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+}
+
+
+button:active {
+    transform: scale(0.95);
+}
